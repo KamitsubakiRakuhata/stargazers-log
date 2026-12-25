@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  color: #24292f;
+  background: #f6f8fa;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+.repository-list {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #d0d7de;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.repository-list li {
+  padding: 1rem 1.25rem;
+}
+
+.repository-list li + li {
+  border-top: 1px solid #d8dee4;
+}
+
+.repository-list a {
+  color: #0969da;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.repository-list a:hover {
+  text-decoration: underline;
+}
+
+.repository-description {
+  margin: 0.4rem 0;
+  color: #57606a;
+}
+
+.repository-date {
+  color: #6e7781;
+  font-size: 0.875rem;
+}

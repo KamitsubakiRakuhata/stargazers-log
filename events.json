@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "microsoft/vscode",
+    "description": "Visual Studio Code",
+    "url": "https://github.com/microsoft/vscode",
+    "starred_at": "2024-01-15"
+  },
+  {
+    "repository": "vercel/next.js",
+    "description": "The React framework for the web",
+    "url": "https://github.com/vercel/next.js",
+    "starred_at": "2024-02-03"
+  },
+  {
+    "repository": "tailwindlabs/tailwindcss",
+    "description": "A utility-first CSS framework",
+    "url": "https://github.com/tailwindlabs/tailwindcss",
+    "starred_at": "2024-03-22"
+  }
+]
